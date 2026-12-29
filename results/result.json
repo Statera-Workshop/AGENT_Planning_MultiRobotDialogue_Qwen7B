@@ -1,0 +1,17 @@
+{
+ "name": "agt4_multi_robot",
+ "group": "P4_AGENT",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above random feasible skills + 0.2",
+ "metric": "task success rate",
+ "value": 0.3,
+ "chance": 0.1067,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.059,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 12:10",
+ "notes": "Multi-robot coordination by dialogue (RoCo, Mandi et al. 2023, simplified): two robots with separate reach take turns, blocks pass over a shared middle zone; Qwen/Qwen2.5-7B-Instruct; 60 tasks, success for put / stack / tower / sort [0.8, 0.2, 0.2, 0.0]; at most 14 steps per robot; peak VRAM 14.4 GiB; seed 777"
+}
